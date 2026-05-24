@@ -1,0 +1,7 @@
+Django==5.2.13
+djangorestframework==3.16.1
+psycopg[binary,pool]==3.3.3
+celery==5.5.3
+redis==6.2.0
+gunicorn==20.1.0
+pywebpush==2.0.3
